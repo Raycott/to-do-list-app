@@ -1,0 +1,114 @@
+body {
+    background: linear-gradient(to right, #32003d, #1e0082);
+}
+
+.container {
+    width: 400px;
+    margin: 100px auto;
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Header */
+.header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.header h1 {
+    font-size: 22px;
+    color: #060054;
+    font-family: "Montserrat", sans-serif;
+}
+
+.icon {
+    width: 30px;
+    height: 30px;
+    margin-left: 10px;
+}
+
+/* Input Container */
+.input-container {
+    display: flex;
+    margin-bottom: 20px;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(230, 230, 230);
+    border-radius: 30px;
+    padding: 10px 20px;
+    margin-bottom: 25px;
+}
+
+#task-input {
+    flex: 1;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    background-color: transparent;
+    padding: 10px;
+    
+}
+
+#add-task-btn {
+    background-color: #1e0082;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 16px;
+    border: none;
+    outline: none;
+    font-family: "Montserrat", sans-serif;
+}
+
+/* Task List */
+ul li {
+    list-style: none;
+    padding: 12px 8px 12px 5px;
+    font-size: 17px;
+    font-family: "Montserrat", sans-serif;
+    cursor: pointer;
+    position: relative;
+}
+
+ul li::before{
+    content: "";
+    position: absolute;
+    left: -30px;
+    height: 26px;
+    width: 26px;
+    border-radius: 50%;
+    background-image: url(To-Do-Img/images/unchecked.png);
+    background-size: cover;
+    background-position: center;
+}
+
+ul li.checked {
+    color: #555;
+    text-decoration: line-through;
+}
+ul li.checked::before {
+    background-image: url(To-Do-Img/images/checked.png);
+}
+
+ul li span {
+    position: absolute;
+    right: 10px;
+    top: 5px;
+    width: 40px;
+    height:40px;
+    color: #555;
+    font-size: 22px;
+    cursor: pointer;
+    line-height: 40px;
+    text-align: center;
+    border-radius: 50%;
+}
+ul li span:hover {
+    color: #ff0000;
+}
+
